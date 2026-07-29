@@ -1,0 +1,162 @@
+.public-portfolio-container {
+    max-width: 960px;
+    margin: 2rem auto;
+    padding: 0 1rem;
+}
+
+.portfolio-card {
+    background: #ffffff;
+    border-radius: 6px;
+    border: 1px solid #eaecf0;
+    padding: 2rem;
+    box-shadow: 0 1px 3px rgba(16, 24, 40, 0.05);
+    margin-bottom: 1.5rem;
+}
+
+.portfolio-header {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+}
+
+.portfolio-avatar {
+    width: 80px;
+    height: 80px;
+    border-radius: 8px;
+    background: #2563eb;
+    color: #ffffff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 2rem;
+    font-weight: 800;
+}
+
+.portfolio-details h1 {
+    margin: 0;
+    font-size: 1.8rem;
+    font-weight: 800;
+    color: #0f172a;
+}
+
+.portfolio-nickname {
+    display: inline-block;
+    background: #eff6ff;
+    color: #2563eb;
+    border: 1px solid #bfdbfe;
+    padding: 0.2rem 0.6rem;
+    border-radius: 4px;
+    font-weight: 700;
+    font-size: 0.85rem;
+    margin-top: 0.3rem;
+}
+
+.portfolio-role-badge {
+    display: inline-block;
+    background: #f1f5f9;
+    color: #475569;
+    padding: 0.2rem 0.6rem;
+    border-radius: 4px;
+    font-size: 0.825rem;
+    font-weight: 600;
+    margin-left: 0.4rem;
+}
+
+.portfolio-bio {
+    margin-top: 0.8rem;
+    color: #334155;
+    font-size: 0.95rem;
+    line-height: 1.5;
+}
+
+.portfolio-links {
+    display: flex;
+    gap: 0.8rem;
+    margin-top: 1.2rem;
+}
+
+.portfolio-link-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    padding: 0.5rem 1rem;
+    border-radius: 6px;
+    background: #ffffff;
+    border: 1px solid #cbd5e1;
+    color: #334155;
+    text-decoration: none;
+    font-size: 0.85rem;
+    font-weight: 600;
+}
+
+.portfolio-link-btn:hover {
+    border-color: #2563eb;
+    color: #2563eb;
+}
+
+.section-title {
+    font-size: 1.2rem;
+    font-weight: 800;
+    color: #0f172a;
+    margin-bottom: 1rem;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.skills-flex {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+}
+
+.skill-tag {
+    background: #f1f5f9;
+    color: #2563eb;
+    border: 1px solid #cbd5e1;
+    padding: 0.3rem 0.8rem;
+    border-radius: 4px;
+    font-size: 0.825rem;
+    font-weight: 700;
+}
+
+.projects-list {
+    display: flex;
+    flex-direction: column;
+    gap: 0.9rem;
+}
+
+.project-item-card {
+    background: #ffffff;
+    border: 1px solid #eaecf0;
+    border-radius: 6px;
+    padding: 1.2rem;
+}
+
+.project-item-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.project-item-title {
+    font-size: 1.1rem;
+    font-weight: 800;
+    color: #0f172a;
+    margin: 0;
+}
+
+.project-item-cat {
+    background: #eff6ff;
+    color: #2563eb;
+    padding: 0.2rem 0.6rem;
+    border-radius: 4px;
+    font-size: 0.75rem;
+    font-weight: 700;
+}
+
+.project-item-desc {
+    color: #334155;
+    font-size: 0.9rem;
+    margin: 0.4rem 0;
+}

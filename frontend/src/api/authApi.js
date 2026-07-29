@@ -1,7 +1,5 @@
-import axios from "axios";
-
-const API = import.meta.env.VITE_API_URL;
+import apiClient from "./apiClient";
 
 export const login = (data) => {
-    return axios.post(`${API}/auth/login`, data);
+    return apiClient.post("/api/auth/login", data);
 };

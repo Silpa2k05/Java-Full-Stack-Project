@@ -1,0 +1,148 @@
+/* DepartmentList.css — Department Faculty & Students Table Styling */
+
+.department-list-page,
+.dept-page {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.department-list-header,
+.dept-header-bar {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    background: #ffffff;
+    padding: 1.6rem 2rem;
+    border-radius: 16px;
+    border: 1.5px solid #e3e3e3;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.04);
+    gap: 1rem;
+}
+
+.department-list-header h1,
+.dept-header-bar h1 {
+    font-size: 1.65rem;
+    font-weight: 800;
+    color: #111111;
+    margin: 0 0 0.3rem 0;
+}
+
+.department-list-header p,
+.dept-header-bar p {
+    color: #68696c;
+    font-size: 0.92rem;
+    margin: 0;
+}
+
+.department-list-actions {
+    display: flex;
+    gap: 0.75rem;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.department-list-actions button {
+    background: #d90429;
+    color: #ffffff;
+    border: none;
+    padding: 0.7rem 1.4rem;
+    border-radius: 8px;
+    font-weight: 700;
+    cursor: pointer;
+    font-size: 0.9rem;
+    transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.department-list-actions button:disabled {
+    background: #e2e8f0;
+    color: #94a3b8;
+    cursor: not-allowed;
+}
+
+.department-list-actions button:hover:not(:disabled) {
+    background: #b3021f;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 16px rgba(217, 4, 41, 0.3);
+}
+
+/* Table Wrapper Card */
+.department-list-table-wrapper,
+.dept-table-card {
+    background: #ffffff;
+    border-radius: 16px;
+    border: 1.5px solid #e3e3e3;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.04);
+    overflow: hidden;
+    overflow-x: auto;
+}
+
+.department-list-table,
+.dept-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.92rem;
+}
+
+.department-list-table th,
+.dept-table th {
+    background: #fafafa;
+    color: #111111;
+    font-weight: 800;
+    text-align: left;
+    padding: 1.1rem 1.5rem;
+    border-bottom: 1.5px solid #e3e3e3;
+    text-transform: uppercase;
+    font-size: 0.78rem;
+    letter-spacing: 0.03em;
+}
+
+.department-list-table td,
+.dept-table td {
+    padding: 1rem 1.5rem;
+    border-bottom: 1px solid #f0f0f0;
+    color: #444444;
+}
+
+.department-list-table tbody tr:nth-child(even) td,
+.dept-table tbody tr:nth-child(even) td {
+    background: #fafafa;
+}
+
+.department-list-table tr:hover td,
+.dept-table tr:hover td {
+    background: #fee2e2 !important;
+}
+
+/* Action Buttons inside Department Tables */
+.department-list-table button {
+    padding: 0.45rem 0.9rem;
+    font-size: 0.82rem;
+    border-radius: 6px;
+    font-weight: 700;
+    border: 1px solid #bfdbfe;
+    background: #eff6ff;
+    color: #1d4ed8;
+    cursor: pointer;
+    margin-right: 0.5rem;
+    transition: all 0.2s ease;
+}
+
+.department-list-table button:hover {
+    background: #2563eb;
+    color: #ffffff;
+}
+
+.department-list-table button.danger,
+.department-list-table button:last-of-type {
+    background: #fee2e2;
+    color: #d90429;
+    border: 1px solid #fca5a5;
+}
+
+.department-list-table button.danger:hover,
+.department-list-table button:last-of-type:hover {
+    background: #d90429;
+    color: #ffffff;
+}

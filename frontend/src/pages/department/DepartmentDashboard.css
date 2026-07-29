@@ -1,0 +1,129 @@
+/* DepartmentDashboard.css — Department Dashboard Theme */
+
+.department-dashboard,
+.dept-dashboard {
+    display: flex;
+    flex-direction: column;
+    gap: 1.8rem;
+}
+
+.department-dashboard-header,
+.dept-header {
+    background: #ffffff;
+    padding: 2rem;
+    border-radius: 16px;
+    border: 1.5px solid #e3e3e3;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.04);
+}
+
+.department-dashboard-header h1,
+.dept-header h1 {
+    color: #111111;
+    font-size: 1.8rem;
+    font-weight: 800;
+    margin-bottom: 0.5rem;
+}
+
+.department-dashboard-header p,
+.dept-header p {
+    color: #68696c;
+    font-size: 0.95rem;
+}
+
+.department-dashboard-cards,
+.dept-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 1.5rem;
+}
+
+.department-dashboard-card,
+.dept-card {
+    background: #ffffff;
+    padding: 1.6rem;
+    border-radius: 14px;
+    border: 1.5px solid #e3e3e3;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.04);
+    transition: transform 0.25s ease, border-color 0.25s ease;
+}
+
+.department-dashboard-card:hover,
+.dept-card:hover {
+    transform: translateY(-4px);
+    border-color: #d90429;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.06);
+}
+
+.department-dashboard-card h2,
+.dept-card h2 {
+    color: #68696c;
+    font-size: 0.9rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.02em;
+}
+
+.department-dashboard-card h3,
+.dept-card h3 {
+    margin: 0.8rem 0;
+    color: #d90429;
+    font-size: 2.2rem;
+    font-weight: 900;
+}
+
+.department-dashboard-card p,
+.dept-card p {
+    color: #68696c;
+    font-size: 0.85rem;
+}
+
+.department-dashboard-sections,
+.dept-sections {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 1.5rem;
+}
+
+.department-dashboard-panel,
+.dept-panel {
+    background: #ffffff;
+    padding: 1.6rem;
+    border-radius: 16px;
+    border: 1.5px solid #e3e3e3;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.04);
+}
+
+.department-dashboard-panel h2,
+.dept-panel h2 {
+    margin-bottom: 1.2rem;
+    color: #111111;
+    font-size: 1.25rem;
+    font-weight: 800;
+}
+
+.department-dashboard-panel ul,
+.dept-panel ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.department-dashboard-panel li,
+.dept-panel li {
+    padding: 0.85rem 0;
+    border-bottom: 1px solid #f0f0f0;
+    color: #444444;
+    font-size: 0.9rem;
+}
+
+.department-dashboard-panel li:last-child,
+.dept-panel li:last-child {
+    border-bottom: none;
+}
+
+@media (max-width: 900px) {
+    .department-dashboard-sections,
+    .dept-sections {
+        grid-template-columns: 1fr;
+    }
+}

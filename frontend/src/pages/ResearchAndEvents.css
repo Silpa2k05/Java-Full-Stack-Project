@@ -1,0 +1,88 @@
+/* ResearchAndEvents.css — Research & Events Hub Theme */
+
+.re-container {
+    max-width: 960px;
+    margin: 1.5rem auto;
+    padding: 0 1rem;
+}
+
+.re-tabs {
+    display: flex;
+    gap: 0.8rem;
+    border-bottom: 2px solid #e3e3e3;
+    margin-bottom: 1.8rem;
+    overflow-x: auto;
+}
+
+.re-tab-btn {
+    padding: 0.75rem 1.4rem;
+    font-size: 0.95rem;
+    font-weight: 700;
+    background: none;
+    border: none;
+    color: #68696c;
+    cursor: pointer;
+    border-bottom: 3px solid transparent;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    white-space: nowrap;
+    transition: all 0.2s ease;
+}
+
+.re-tab-btn.active {
+    color: #d90429;
+    border-bottom-color: #d90429;
+}
+
+.re-card {
+    background: #ffffff;
+    border-radius: 16px;
+    border: 1.5px solid #e3e3e3;
+    padding: 1.6rem;
+    margin-bottom: 1.5rem;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.04);
+}
+
+.re-card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 0.8rem;
+    flex-wrap: wrap;
+    gap: 0.6rem;
+}
+
+.re-title {
+    font-size: 1.2rem;
+    font-weight: 800;
+    color: #111111;
+    margin: 0;
+}
+
+.re-badge {
+    background: #fee2e2;
+    color: #d90429;
+    border: 1px solid #fca5a5;
+    padding: 0.25rem 0.65rem;
+    border-radius: 6px;
+    font-size: 0.75rem;
+    font-weight: 800;
+    text-transform: uppercase;
+}
+
+.re-desc {
+    color: #444444;
+    font-size: 0.95rem;
+    line-height: 1.6;
+    margin-bottom: 1rem;
+}
+
+@media (max-width: 768px) {
+    .re-container {
+        padding: 0 0.5rem;
+    }
+    .re-card {
+        padding: 1.2rem;
+    }
+}

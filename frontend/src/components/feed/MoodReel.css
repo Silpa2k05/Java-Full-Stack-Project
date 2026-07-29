@@ -1,0 +1,74 @@
+.mood-reel-container {
+    display: flex;
+    gap: 1.4rem;
+    overflow-x: auto;
+    padding: 0.8rem 0;
+    margin-bottom: 2rem;
+    scrollbar-width: thin;
+}
+
+.story-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.4rem;
+    cursor: pointer;
+    flex-shrink: 0;
+}
+
+.story-avatar-ring {
+    width: 64px;
+    height: 64px;
+    border-radius: 50%;
+    padding: 3px;
+    background: linear-gradient(135deg, #a855f7 0%, #6366f1 50%, #eab308 100%);
+    box-shadow: 0 0 20px rgba(168, 85, 247, 0.4);
+    transition: transform 0.25s ease;
+}
+
+.story-item:hover .story-avatar-ring {
+    transform: scale(1.08);
+}
+
+.story-avatar-inner {
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    background: #07102a;
+    border: 2px solid #07102a;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.3rem;
+    font-weight: 800;
+    color: #c084fc;
+    position: relative;
+}
+
+.story-icon-badge {
+    position: absolute;
+    bottom: -2px;
+    right: -2px;
+    background: #1e1b4b;
+    border: 1px solid #a855f7;
+    color: #eab308;
+    border-radius: 50%;
+    width: 22px;
+    height: 22px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.75rem;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.4);
+}
+
+.story-label {
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: #cbd5e1;
+    max-width: 70px;
+    text-align: center;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}

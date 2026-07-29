@@ -1,0 +1,289 @@
+/* ================= PROJECTS OVERVIEW — MONOCHROME THEME ================= */
+
+.projects-overview {
+    --po-bg: #fafafa;
+    --po-card: #ffffff;
+    --po-text: #141414;
+    --po-muted: #52525b;
+    --po-border: #e3e3e3;
+    --po-black: #111111;
+    --po-red: #d90429;
+    --po-red-dark: #b3021f;
+
+    --c-amber: #f59e0b;
+    --c-blue: #2563eb;
+    --c-green: #16a34a;
+    --c-purple: #7c3aed;
+    --c-red: #e11d48;
+    --c-teal: #0891b2;
+
+    max-width: 1160px;
+    margin: 0 auto;
+    padding: 0 5% 4rem;
+}
+
+/* ================= HEADER ================= */
+
+.projects-overview-header {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.6rem;
+    margin-bottom: 2.6rem;
+    text-align: center;
+}
+
+.projects-overview-header svg {
+    color: var(--po-red);
+    font-size: 1.5rem;
+    flex-shrink: 0;
+}
+
+.projects-overview-header h2 {
+    font-size: 1.6rem;
+    font-weight: 900;
+    color: var(--po-black);
+}
+
+/* ================= FEATURE CARD GRID ================= */
+
+.pf-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.pf-card {
+    position: relative;
+    background: var(--po-card);
+    border: 1.5px solid var(--po-border);
+    border-radius: 16px;
+    padding: 1.8rem 1.7rem;
+    transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+    overflow: hidden;
+}
+
+.pf-card::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 4px;
+    background: var(--po-black);
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform 0.3s ease;
+}
+
+.pf-card:hover {
+    transform: translateY(-8px);
+    border-color: transparent;
+    box-shadow: 0 16px 34px rgba(0, 0, 0, 0.1);
+}
+
+.pf-card:hover::before {
+    transform: scaleX(1);
+}
+
+.pf-card.color-amber::before { background: var(--c-amber); }
+.pf-card.color-blue::before { background: var(--c-blue); }
+.pf-card.color-green::before { background: var(--c-green); }
+.pf-card.color-purple::before { background: var(--c-purple); }
+.pf-card.color-red::before { background: var(--c-red); }
+.pf-card.color-teal::before { background: var(--c-teal); }
+
+.pf-card-wide {
+    grid-column: span 3;
+}
+
+.pf-icon {
+    width: 54px;
+    height: 54px;
+    border-radius: 14px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 22px;
+    color: #ffffff;
+    background: var(--po-black);
+    margin-bottom: 1.1rem;
+    transition: transform 0.25s ease;
+}
+
+.pf-card:hover .pf-icon {
+    transform: scale(1.08) rotate(-4deg);
+}
+
+.pf-icon.color-amber { background: var(--c-amber); }
+.pf-icon.color-blue { background: var(--c-blue); }
+.pf-icon.color-green { background: var(--c-green); }
+.pf-icon.color-purple { background: var(--c-purple); }
+.pf-icon.color-red { background: var(--c-red); }
+.pf-icon.color-teal { background: var(--c-teal); }
+
+.pf-card h3 {
+    font-size: 1.1rem;
+    font-weight: 900;
+    color: var(--po-text);
+    margin-bottom: 0.8rem;
+}
+
+.pf-card ul {
+    font-size: 0.88rem;
+    color: var(--po-muted);
+    line-height: 1.65;
+    padding-left: 1.15rem;
+    margin: 0;
+}
+
+.pf-card ul li {
+    margin-bottom: 6px;
+}
+
+.pf-card ul li:last-child {
+    margin-bottom: 0;
+}
+
+.pf-card ul strong {
+    color: var(--po-text);
+}
+
+.pf-desc {
+    font-size: 0.9rem;
+    color: var(--po-muted);
+    line-height: 1.6;
+    margin-bottom: 1rem;
+    max-width: 720px;
+}
+
+/* ================= CHIPS ================= */
+
+.pf-chip-group {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+}
+
+.pf-chip {
+    background: var(--po-bg);
+    border: 1px solid #cbd5e1;
+    border-radius: 20px;
+    padding: 0.32rem 0.85rem;
+    font-size: 0.8rem;
+    font-weight: 700;
+    color: #0f172a;
+    transition: transform 0.2s ease, border-color 0.2s ease;
+}
+
+.pf-chip:hover {
+    transform: translateY(-2px);
+    border-color: var(--c-purple);
+}
+
+/* ================= BADGES ================= */
+
+.pf-badge-group {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.6rem;
+}
+
+.pf-badge {
+    border-radius: 20px;
+    padding: 0.4rem 0.9rem;
+    font-size: 0.82rem;
+    font-weight: 800;
+    border: 1px solid transparent;
+    transition: transform 0.2s ease;
+}
+
+.pf-badge:hover {
+    transform: translateY(-2px);
+}
+
+.pf-badge-green {
+    background: #dcfce7;
+    border-color: #86efac;
+    color: #15803d;
+}
+
+.pf-badge-blue {
+    background: #dbeafe;
+    border-color: #93c5fd;
+    color: #1d4ed8;
+}
+
+.pf-badge-purple {
+    background: #f3e8ff;
+    border-color: #d8b4fe;
+    color: #7e22ce;
+}
+
+.pf-badge-amber {
+    background: #fef3c7;
+    border-color: #fde047;
+    color: #b45309;
+}
+
+/* ================= CTA ================= */
+
+.projects-cta {
+    background: linear-gradient(135deg, #111111 0%, #1f2937 100%);
+    border-radius: 16px;
+    padding: 2.8rem 2rem;
+    text-align: center;
+    color: #ffffff;
+    margin-top: 3rem;
+}
+
+.projects-cta h3 {
+    font-size: 1.55rem;
+    font-weight: 900;
+    margin-bottom: 0.6rem;
+}
+
+.projects-cta p {
+    font-size: 0.95rem;
+    color: #9ca3af;
+    max-width: 650px;
+    margin: 0 auto 1.6rem;
+    line-height: 1.55;
+}
+
+.projects-cta-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+    flex-wrap: wrap;
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media (max-width: 1100px) {
+    .pf-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .pf-card-wide {
+        grid-column: span 2;
+    }
+}
+
+@media (max-width: 700px) {
+    .pf-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .pf-card-wide {
+        grid-column: span 1;
+    }
+
+    .pf-card {
+        padding: 1.5rem 1.3rem;
+    }
+
+    .projects-cta {
+        padding: 2rem 1.2rem;
+    }
+}

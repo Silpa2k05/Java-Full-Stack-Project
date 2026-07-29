@@ -1,0 +1,184 @@
+/* AdminList.css — Admin & Department Table Styling & Action Controls */
+
+.admin-list-page,
+.admin-page {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.admin-list-header,
+.admin-header {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    background: #ffffff;
+    padding: 1.5rem 2rem;
+    border-radius: 16px;
+    border: 1.5px solid #e3e3e3;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.04);
+    gap: 1rem;
+}
+
+.admin-list-header h1,
+.admin-header h1 {
+    font-size: 1.6rem;
+    font-weight: 800;
+    color: #111111;
+    margin: 0;
+}
+
+.admin-list-actions {
+    display: flex;
+    gap: 0.75rem;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.admin-list-actions button,
+.btn-primary {
+    background: #d90429;
+    color: #ffffff;
+    border: none;
+    padding: 0.7rem 1.4rem;
+    border-radius: 8px;
+    font-weight: 700;
+    cursor: pointer;
+    font-size: 0.9rem;
+    transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.admin-list-actions button:disabled {
+    background: #e2e8f0;
+    color: #94a3b8;
+    cursor: not-allowed;
+}
+
+.admin-list-actions button:hover:not(:disabled),
+.btn-primary:hover {
+    background: #b3021f;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 16px rgba(217, 4, 41, 0.3);
+}
+
+/* Search Bar Filter Row */
+.admin-search-bar {
+    background: #ffffff;
+    border: 1.5px solid #e3e3e3;
+    border-radius: 12px;
+    padding: 0.8rem 1.2rem;
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    color: #68696c;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.03);
+}
+
+.admin-search-bar input {
+    border: none;
+    outline: none;
+    width: 100%;
+    font-size: 0.95rem;
+    color: #141414;
+    font-weight: 500;
+    background: transparent;
+}
+
+/* Table Container & Styling */
+.admin-list-table-wrapper,
+.table-card {
+    background: #ffffff;
+    border-radius: 16px;
+    border: 1.5px solid #e3e3e3;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.04);
+    overflow: hidden;
+    overflow-x: auto;
+}
+
+.admin-list-table,
+.admin-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.92rem;
+}
+
+.admin-list-table th,
+.admin-table th {
+    background: #fafafa;
+    color: #111111;
+    font-weight: 800;
+    text-align: left;
+    padding: 1.1rem 1.5rem;
+    border-bottom: 1.5px solid #e3e3e3;
+    text-transform: uppercase;
+    font-size: 0.78rem;
+    letter-spacing: 0.03em;
+}
+
+.admin-list-table td,
+.admin-table td {
+    padding: 1rem 1.5rem;
+    border-bottom: 1px solid #f0f0f0;
+    color: #444444;
+}
+
+.admin-list-table tbody tr:nth-child(even) td,
+.admin-table tbody tr:nth-child(even) td {
+    background: #fafafa;
+}
+
+.admin-list-table tr:hover td,
+.admin-table tr:hover td {
+    background: #fee2e2 !important;
+}
+
+.admin-list-table button,
+.btn-sm {
+    padding: 0.45rem 0.9rem;
+    font-size: 0.82rem;
+    border-radius: 6px;
+    font-weight: 700;
+    border: none;
+    cursor: pointer;
+    margin-right: 0.5rem;
+    transition: all 0.2s ease;
+}
+
+.admin-list-table button:first-of-type,
+.btn-edit {
+    background: #eff6ff;
+    color: #1d4ed8;
+    border: 1px solid #bfdbfe;
+}
+
+.admin-list-table button:first-of-type:hover,
+.btn-edit:hover {
+    background: #2563eb;
+    color: #ffffff;
+}
+
+.admin-list-table button:last-of-type,
+.btn-delete {
+    background: #fee2e2;
+    color: #d90429;
+    border: 1px solid #fca5a5;
+}
+
+.admin-list-table button:last-of-type:hover,
+.btn-delete:hover {
+    background: #d90429;
+    color: #ffffff;
+}
+
+/* Status Badges */
+.status-pill {
+    padding: 0.25rem 0.65rem;
+    border-radius: 4px;
+    font-size: 0.75rem;
+    font-weight: 800;
+    text-transform: uppercase;
+}
+
+.status-active { background: #dcfce7; color: #15803d; border: 1px solid #a7f3d0; }
+.status-pending { background: #fef3c7; color: #b45309; border: 1px solid #fde68a; }
